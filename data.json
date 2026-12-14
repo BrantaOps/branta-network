@@ -95,6 +95,11 @@
       "logo": "https://branta.pro/assets/kute.svg",
       "website_url": "https://kutewallet.com",
       "block_height": 978822
+    },
+    {
+      "name": "Sabi",
+      "website_url": "https://sabiwallet.online",
+      "coming_soon": true
     }
   ],
   "btcpay": [
