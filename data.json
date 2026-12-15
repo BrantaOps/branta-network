@@ -100,6 +100,11 @@
       "name": "Sabi",
       "website_url": "https://sabiwallet.online",
       "coming_soon": true
+    },
+    {
+      "name": "Yebente",
+      "website_url": "https://altradits.com/yebente",
+      "coming_soon": true
     }
   ],
   "btcpay": [
