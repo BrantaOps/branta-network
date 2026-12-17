@@ -123,5 +123,11 @@
       "logo": "https://branta.pro/assets/btcpay-logo.svg",
       "website_url": "https://www.btcpayserver.it"
     }
+  ],
+  "integrations": [
+    {
+      "name": "Easy Bitcoin Payments",
+      "website_url": "https://easybitcoinpayments.xyz/"
+    }
   ]
 }
